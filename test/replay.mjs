@@ -20,7 +20,7 @@ const env = Object.fromEntries(
     ['PATH', 'HOME', 'TMPDIR', 'CODEX_HOME', 'CLAUDE_CONFIG_DIR'].includes(key),
   ),
 );
-const path = fileURLToPath(new URL('../dist/agy-delegates/server.cjs', import.meta.url));
+const path = fileURLToPath(new URL('../server.cjs', import.meta.url));
 await client.connect(new StdioClientTransport({ command: process.execPath, args: [path], env }));
 try {
   const providers = process.argv[3] ? [process.argv[3]] : ['claude', 'codex'];

@@ -2,5 +2,7 @@
   "name": "agy-delegates",
   "displayName": "Delegate review",
   "version": "0.1.0",
-  "description": "Get a second opinion on a selected diff from Claude Code or Codex."
+  "description": "Get a second opinion on a code change from your own signed-in Claude Code or Codex CLI.",
+  "license": "MIT",
+  "repository": "https://github.com/byrnehollander/agy-delegates"
 }

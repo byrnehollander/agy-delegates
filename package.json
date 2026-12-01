@@ -1,6 +1,5 @@
 {
   "name": "agy-delegates",
-  "version": "0.1.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,8 +7,8 @@
   },
   "scripts": {
     "build": "node build.mjs",
-    "test": "npm run build && node --test test/*.test.mjs",
-    "validate": "npm run build && agy plugin validate --strict ./dist/agy-delegates"
+    "test": "node --test test/*.test.mjs",
+    "validate": "agy plugin validate --strict ."
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
