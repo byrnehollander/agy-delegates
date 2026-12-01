@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agy-delegates": {
+      "command": "node",
+      "timeoutSeconds": 200,
+      "args": ["${PLUGIN_ROOT}/server.cjs"]
+    }
+  }
+}

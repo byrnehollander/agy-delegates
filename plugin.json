@@ -1,0 +1,6 @@
+{
+  "name": "agy-delegates",
+  "displayName": "Delegate review",
+  "version": "0.1.0",
+  "description": "Get a second opinion on a selected diff from Claude Code or Codex."
+}
